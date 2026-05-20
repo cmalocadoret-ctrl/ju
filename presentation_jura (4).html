@@ -1037,6 +1037,162 @@
     letter-spacing: -0.025em;
   }
 
+  /* ============ ATOUTS TERRITOIRE ============ */
+  .atouts-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 30px;
+    flex: 1;
+  }
+  .atouts-left {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .atout-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .atout-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    border: 1px solid var(--line-soft);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+    position: relative;
+    overflow: hidden;
+  }
+  .atout-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px; height: 100%;
+    background: var(--gold);
+    border-radius: 4px 0 0 4px;
+  }
+  .atout-card-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .atout-icon {
+    width: 36px; height: 36px;
+    background: var(--green-light);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--green-deep);
+    flex-shrink: 0;
+  }
+  .atout-card-title {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: var(--green-deep);
+    line-height: 1.15;
+  }
+  .atout-card-body {
+    font-size: 12px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+  .atout-card-body strong {
+    color: var(--green-deep);
+    font-weight: 700;
+  }
+  .atout-source {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 10px;
+    color: var(--green-mid);
+    font-style: italic;
+    opacity: 0.8;
+  }
+  .atout-card.full-width {
+    grid-column: 1 / -1;
+  }
+  .atout-stats-row {
+    display: flex;
+    gap: 10px;
+  }
+  .atout-stat {
+    flex: 1;
+    background: var(--green-light);
+    border-radius: 10px;
+    padding: 10px 12px;
+    text-align: center;
+  }
+  .atout-stat-num {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--green-deep);
+    line-height: 1.1;
+  }
+  .atout-stat-label {
+    font-size: 10.5px;
+    color: var(--ink-soft);
+    line-height: 1.3;
+    margin-top: 3px;
+  }
+  .atouts-right {
+    background: var(--green-deep);
+    border-radius: 20px;
+    padding: 28px;
+    color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .atouts-right-label {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .atouts-right-title {
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--gold-soft);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .atout-arg {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .atout-arg:last-child { border-bottom: none; }
+  .atout-arg-num {
+    width: 24px; height: 24px;
+    min-width: 24px;
+    background: var(--gold);
+    color: var(--green-deep);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 800;
+    margin-top: 2px;
+  }
+  .atout-arg-text {
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: rgba(255,255,255,0.88);
+  }
+  .atout-arg-text strong {
+    color: var(--gold-soft);
+    display: block;
+    font-size: 13.5px;
+    margin-bottom: 2px;
+  }
+
   /* ============ RESPONSIVE ============ */
   @media (max-width: 1100px) {
     .nav { display: none; }
@@ -1080,6 +1236,7 @@
     <button class="nav-item" data-slide="3">Les 2 scopes</button>
     <button class="nav-item" data-slide="4">Cadre</button>
     <button class="nav-item" data-slide="5">Perspectives</button>
+    <button class="nav-item" data-slide="6">Atouts du territoire</button>
   </nav>
   <div class="leaf-badge">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19.2 2.96c1.4 9.3 -3.8 17.04 -8.2 17.04Z"/><path d="M2 21c0 -3 1.85 -5.36 5.08 -6"/></svg>
@@ -1087,7 +1244,7 @@
 </header>
 
 <div class="slide-counter">
-  <span class="current">01</span> / <span class="total">06</span>
+  <span class="current">01</span> / <span class="total">07</span>
 </div>
 
 <div class="nav-buttons">
@@ -1803,6 +1960,209 @@
         </div>
         <div class="picto-cta">
           Construisons demain, ensemble
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 7 : ATOUTS DU TERRITOIRE -->
+  <section class="slide" id="slide-6">
+    <div class="slide-inner">
+      <div class="slide-head">
+        <div>
+          <span class="slide-tag">Attractivité · Infrastructures &amp; économie</span>
+          <h2 class="slide-title">Pourquoi s'implanter<br>dans le Jura ?</h2>
+        </div>
+      </div>
+
+      <div class="slide-body" style="padding-bottom: 130px;">
+        <div class="atouts-layout">
+
+          <!-- COLONNE GAUCHE : cartes atouts -->
+          <div class="atouts-left">
+
+            <!-- Stats résumées -->
+            <div class="atout-stats-row">
+              <div class="atout-stat">
+                <div class="atout-stat-num">3 500 km</div>
+                <div class="atout-stat-label">de routes<br>départementales</div>
+              </div>
+              <div class="atout-stat">
+                <div class="atout-stat-num">21,6 %</div>
+                <div class="atout-stat-label">d'emplois industriels<br>(1er en BFC)</div>
+              </div>
+              <div class="atout-stat">
+                <div class="atout-stat-num">5,6 %</div>
+                <div class="atout-stat-label">taux de chômage<br>(vs 7,1 % national)</div>
+              </div>
+              <div class="atout-stat">
+                <div class="atout-stat-num">2h</div>
+                <div class="atout-stat-label">de Paris<br>en TGV (Dole)</div>
+              </div>
+            </div>
+
+            <!-- Rangée 1 : route + rail -->
+            <div class="atout-row">
+              <div class="atout-card">
+                <div class="atout-card-head">
+                  <div class="atout-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6l9-3 9 3M6 21V9M18 21V9"/></svg>
+                  </div>
+                  <div class="atout-card-title">A39 &amp; A36 — Carrefour autoroutier</div>
+                </div>
+                <div class="atout-card-body">
+                  Les autoroutes <strong>A39 (Dijon–Bourg-en-Bresse)</strong> et <strong>A36 (Beaune–Mulhouse)</strong> se croisent à Dole, reliant le territoire aux corridors nord-sud (vallée du Rhône) et est-ouest (Alsace–Allemagne).
+                  <span class="atout-source">Source : Wikipedia, Transports dans le département du Jura</span>
+                </div>
+              </div>
+              <div class="atout-card">
+                <div class="atout-card-head">
+                  <div class="atout-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8Z"/><path d="M3 10l2-6h14l2 6"/><circle cx="8" cy="17" r="1"/><circle cx="16" cy="17" r="1"/></svg>
+                  </div>
+                  <div class="atout-card-title">TGV &amp; fret ferroviaire</div>
+                </div>
+                <div class="atout-card-body">
+                  La gare de Dole est desservie par <strong>TGV, TGV Lyria</strong> (Paris–Lausanne) et est ouverte au <strong>service fret SNCF</strong> y compris wagons isolés. Connexions TER vers Lyon, Besançon et Saint-Claude.
+                  <span class="atout-source">Source : Gare de Dole-Ville, Wikipedia</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rangée 2 : réseau départemental + zones activité -->
+            <div class="atout-row">
+              <div class="atout-card">
+                <div class="atout-card-head">
+                  <div class="atout-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12H3l9-9 9 9h-2"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M9 21v-6h6v6"/></svg>
+                  </div>
+                  <div class="atout-card-title">Réseau routier départemental dense</div>
+                </div>
+                <div class="atout-card-body">
+                  Le Département gère <strong>3 500 km de routes</strong>, 930 ponts et 26 centres d'exploitation. En 2025, <strong>32 M€</strong> votés pour entretien, modernisation et sécurisation. Un réseau au service de la logistique industrielle quotidienne.
+                  <span class="atout-source">Source : jura.fr, département du Jura</span>
+                </div>
+              </div>
+              <div class="atout-card">
+                <div class="atout-card-head">
+                  <div class="atout-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="13" rx="2"/><path d="M8 22V9M16 22V9M3 13h18M8 9V6a4 4 0 0 1 8 0v3"/></svg>
+                  </div>
+                  <div class="atout-card-title">Zones d'activités modernes</div>
+                </div>
+                <div class="atout-card-body">
+                  Des <strong>parcs d'entreprises</strong> répartis sur tout le territoire : Dole, Lons-le-Saunier, Poligny, Arbois, Saint-Claude. Foncier disponible et accès autoroutier direct pour les flux logistiques entrants et sortants.
+                  <span class="atout-source">Source : jura-tourism.com, Entreprendre et investir</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rangée 3 : proximité métropoles + aéroport -->
+            <div class="atout-row">
+              <div class="atout-card">
+                <div class="atout-card-head">
+                  <div class="atout-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                  </div>
+                  <div class="atout-card-title">Position centrale en Europe</div>
+                </div>
+                <div class="atout-card-body">
+                  À moins de <strong>2h de Lyon, Dijon, Besançon et Genève</strong>, le Jura bénéficie d'une position clé sur l'axe Rhin–Rhône. Proximité avec les marchés suisses et accès aux bassins de consommation rhénans.
+                  <span class="atout-source">Source : jura-tourism.com, Entreprendre et investir</span>
+                </div>
+              </div>
+              <div class="atout-card">
+                <div class="atout-card-head">
+                  <div class="atout-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21 4 19 2c-2-2-4-2-5.5-.5L10 5 1.8 6.2c-.5.1-.9.5-1 1-.1.6.2 1.2.7 1.6l3.5 3.5-1 4.6c-.1.6.1 1.2.7 1.6.6.4 1.3.3 1.8-.1L9 15.2l4.8 4.8c.5.5 1.2.6 1.8.1.6-.4.8-1.1.7-1.6z"/></svg>
+                  </div>
+                  <div class="atout-card-title">Aéroport Dole-Jura</div>
+                </div>
+                <div class="atout-card-body">
+                  L'aéroport <strong>Dole-Jura</strong> offre des connexions directes vers plusieurs destinations européennes. Il complète le dispositif multimodal (TGV + autoroute + aérien) pour les cadres, clients et fournisseurs étrangers.
+                  <span class="atout-source">Source : gare de Dole-Ville, Wikipedia</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- COLONNE DROITE : arguments négociation -->
+          <div class="atouts-right">
+            <div class="atouts-right-label">Arguments de négociation</div>
+            <div class="atouts-right-title">Ce que le Jura offre<br>à l'entreprise</div>
+
+            <div class="atout-arg">
+              <div class="atout-arg-num">1</div>
+              <div class="atout-arg-text">
+                <strong>Un bassin d'emploi industriel solide</strong>
+                21,6 % d'emplois industriels, taux le plus élevé de Bourgogne-Franche-Comté. L'entreprise s'inscrit dans un tissu de PME et de multinationales (Solvay, SKF, Bel…) avec des savoir-faire reconnus.
+              </div>
+            </div>
+
+            <div class="atout-arg">
+              <div class="atout-arg-num">2</div>
+              <div class="atout-arg-text">
+                <strong>Accessibilité logistique directe</strong>
+                Deux autoroutes (A39, A36) + fret ferroviaire à Dole + aéroport = une chaîne multimodale complète pour desservir les marchés français, européens et suisses sans détour.
+              </div>
+            </div>
+
+            <div class="atout-arg">
+              <div class="atout-arg-num">3</div>
+              <div class="atout-arg-text">
+                <strong>Un territoire qui investit dans ses routes</strong>
+                32 M€ en 2025 pour le réseau départemental. L'entreprise bénéficie d'un réseau entretenu, fiable et sécurisé pour ses flux de matières premières et de produits finis.
+              </div>
+            </div>
+
+            <div class="atout-arg">
+              <div class="atout-arg-num">4</div>
+              <div class="atout-arg-text">
+                <strong>Main-d'œuvre qualifiée et fidèle</strong>
+                Taux de chômage à 5,6 %, bien en dessous de la moyenne nationale. Les entreprises artisanales du Jura affichent la productivité du travail la plus élevée de la région.
+              </div>
+            </div>
+
+            <div class="atout-arg">
+              <div class="atout-arg-num">5</div>
+              <div class="atout-arg-text">
+                <strong>Mutualisation logistique possible</strong>
+                La densité industrielle du territoire et la présence de grands entrepôts (Intermarché, Poste, SNCF) offrent des opportunités concrètes de regroupement de flux et de logistique bas carbone partagée.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-band">
+        <div class="quote-band-content">
+          <span class="quote-marks">"</span>
+          <p>Le Jura n'est pas seulement un cadre : c'est un avantage compétitif pour la chaîne logistique</p>
+          <span class="quote-marks">"</span>
+        </div>
+      </div>
+
+      <div class="pictos-bar">
+        <div class="picto">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6l9-3 9 3M6 21V9M18 21V9"/></svg>
+          A39 &amp; A36
+        </div>
+        <div class="picto">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8Z"/><path d="M3 10l2-6h14l2 6"/><circle cx="8" cy="17" r="1"/><circle cx="16" cy="17" r="1"/></svg>
+          TGV &amp; Fret Dole
+        </div>
+        <div class="picto">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19.2 2.96c1.4 9.3-3.8 17.04-8.2 17.04Z"/></svg>
+          21,6 % industrie
+        </div>
+        <div class="picto">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          Chômage 5,6 %
+        </div>
+        <div class="picto-cta">
+          Un territoire compétitif
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
         </div>
       </div>
